@@ -1,0 +1,25 @@
+# ===== Secrets: NEVER commit these =====
+application-local.properties
+.env
+.env.*
+!.env.example
+
+# ===== Java / Maven (backend) =====
+target/
+.mvn/wrapper/maven-wrapper.jar
+*.class
+*.log
+
+# ===== Node / Angular (frontend) =====
+node_modules/
+dist/
+.angular/
+coverage/
+
+# ===== Editors and operating system junk =====
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+Thumbs.db
+.DS_Store

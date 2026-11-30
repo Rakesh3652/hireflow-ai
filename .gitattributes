@@ -1,0 +1,11 @@
+# Store all text files with Linux-style line endings (LF) inside Git
+* text=auto eol=lf
+
+# Windows script files must keep Windows-style line endings (CRLF) or they break
+*.cmd text eol=crlf
+*.bat text eol=crlf
+
+# These are not text: never touch their bytes
+*.png binary
+*.jpg binary
+*.pdf binary
